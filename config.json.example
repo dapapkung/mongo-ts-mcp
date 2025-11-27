@@ -1,0 +1,40 @@
+{
+  "connections": {
+    "mongodb-prod": {
+      "uri": "mongodb://localhost:27017/?directConnection=true&authSource=mongodb-prod",
+      "database": "databasemu",
+      "username": "usernamedbmu",
+      "password": "passworddbmu",
+      "description": "Production Database",
+      "options": {
+        "maxPoolSize": 5,
+        "minPoolSize": 1,
+        "maxIdleTimeMS": 30000
+      }
+    },
+    "mongodb-staging": {
+      "uri": "mongodb://localhost:27017/?directConnection=true&authSource=mongodb-staging",
+      "database": "databasemu",
+      "username": "usernamedbmu",
+      "password": "passworddbmu",
+      "description": "Staging Database",
+      "options": {
+        "maxPoolSize": 5,
+        "minPoolSize": 1,
+        "maxIdleTimeMS": 30000
+      }
+    },
+    "mongodb-development": {
+      "uri": "mongodb://localhost:27017/?directConnection=true&authSource=mongodb-dev",
+      "database": "databasemu",
+      "username": "usernamedbmu",
+      "password": "passworddbmu",
+      "description": "Development Database",
+      "options": {
+        "maxPoolSize": 5,
+        "minPoolSize": 1,
+        "maxIdleTimeMS": 30000
+      }
+    }
+  }
+}

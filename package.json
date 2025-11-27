@@ -1,0 +1,51 @@
+{
+  "name": "mongo-ts-mcp",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol (MCP) server for MongoDB operations, built with TypeScript",
+  "main": "src/index.ts",
+  "type": "module",
+  "bin": {
+    "mongodb-mcp": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts",
+    "watch": "tsx watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mongodb",
+    "database",
+    "claude",
+    "anthropic",
+    "typescript",
+    "llm",
+    "ai"
+  ],
+  "author": "Dafa Pramudya",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dapapkung/mongo-ts-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dapapkung/mongo-ts-mcp/issues"
+  },
+  "homepage": "https://github.com/dapapkung/mongo-ts-mcp#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
